@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/drawerMainGroup"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/navDashboard"
+            android:icon="@drawable/ic_home"
+            android:title="Dashboard"
+            android:checkable="true" />
+
+        <item
+            android:id="@+id/navFindDonors"
+            android:icon="@drawable/ic_donors"
+            android:title="Find Blood Donors"
+            android:checkable="true" />
+
+        <item
+            android:id="@+id/navDonateBlood"
+            android:icon="@drawable/ic_donate"
+            android:title="Donate Blood"
+            android:checkable="true" />
+
+        <item
+            android:id="@+id/navBloodRequests"
+            android:icon="@drawable/ic_requests"
+            android:title="Blood Requests"
+            android:checkable="true" />
+
+        <item
+            android:id="@+id/navProfile"
+            android:icon="@drawable/ic_profile"
+            android:title="My Profile"
+            android:checkable="true" />
+
+    </group>
+
+    <item android:title="Other">
+        <menu>
+
+            <item
+                android:id="@+id/navSettings"
+                android:icon="@drawable/ic_settings"
+                android:title="Settings" />
+
+            <item
+                android:id="@+id/navLogout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+
+        </menu>
+    </item>
+
+</menu>

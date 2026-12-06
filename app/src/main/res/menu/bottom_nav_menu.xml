@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navBottomHome"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/navBottomDonors"
+        android:icon="@drawable/ic_donors"
+        android:title="Donors" />
+
+    <item
+        android:id="@+id/navBottomRequests"
+        android:icon="@drawable/ic_requests"
+        android:title="Requests" />
+
+    <item
+        android:id="@+id/navBottomProfile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile" />
+
+</menu>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:background="#FFFFFF"
+    android:elevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvRequestBloodGroup"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="O+"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#B5121B"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="12dp">
+
+            <TextView
+                android:id="@+id/tvRequestPatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Patient Name"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#222222"/>
+
+            <TextView
+                android:id="@+id/tvRequestHospital"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hospital Name"
+                android:textSize="14sp"
+                android:textColor="#666666"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvRequestUrgency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Urgent"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#B5121B"
+            android:padding="6dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvRequestCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="City: Islamabad"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:id="@+id/tvRequestUnits"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Required: 2 Bags"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvRequestContact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contact: 03001112223"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:layout_marginTop="5dp"/>
+
+    <Button
+        android:id="@+id/btnRequestCall"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="CONTACT REQUESTER"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#B5121B"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

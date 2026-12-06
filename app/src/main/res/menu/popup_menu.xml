@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/popupCall"
+        android:title="Call Donor"/>
+
+    <item
+        android:id="@+id/popupMessage"
+        android:title="Message"/>
+
+    <item
+        android:id="@+id/popupDetails"
+        android:title="View Details"/>
+
+</menu>
